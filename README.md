@@ -8,3 +8,15 @@ JavaScriptによる非同期処理でリアルタイムに更新・表示され�
 
 ※ セキュリティの観点から、サーバー側（PHP / DB）の
 実ファイルは本リポジトリには含めていません。
+
+Unity(WebGL)
+   ↓ HTTP POST
+PHP (save_score.php)
+   ↓
+MySQL
+   ↑
+PHP (get_ranking.php)
+   ↓ JSON
+JavaScript
+   ↓
+ランキング表示
